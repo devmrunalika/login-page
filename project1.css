@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-image:url("backimg.png");
+    background-size: cover;
+    background-position:center;
+    font-family:"Poppins", sans-serif;
+    display:flex;
+    background-repeat: no-repeat;
+    justify-content:center;
+    align-items:center;
+}
+.container{
+    margin-top:100px;
+    background-color:rgba(255, 255, 255, 0.888);
+    border-radius:20px;
+    height:500px;
+    width:400px;
+    text-align:center;
+}
+.container>.circleprofile{
+    color:rgb(92, 84,180);
+    font-size:4.5em;
+    padding-top:20px;
+    box-shadow:rgba(0, 0, 0, 0.293);
+}
+h2{
+    font-weight:600;
+}
+.container .log{
+    font-weight:300;
+    font-size:0.8em;
+    padding-bottom:15px;
+
+}
+
+.container .username input[type="text"]{
+     border-radius:5px;
+    text-align:left;
+    padding:12px 40px;
+    width:60%;
+    border-color:rgba(220, 220, 220, 0.488);
+}
+.container .username>i{
+    color:grey;
+    position:relative;
+    left:30px;
+}
+.container .username:has(input:not(:placeholder-shown)) > i{
+    visibility:hidden;
+}
+.container .password{
+    position:relative;
+    padding-top:20px;
+    text-align:center;
+    padding-bottom:10px;
+}
+.container .password input[type="password"]{
+    border-radius:5px;
+    text-align:left;
+    padding:12px 40px;
+    width:60%;
+    border-color:rgba(220,220,220,0.488);
+}
+.container .password>.fa-lock{
+    color:grey;
+    position:relative;
+    left:30px;
+}
+.container .password:has(input:not(:placeholder-shown))> .fa-lock{
+    visibility:hidden;
+}
+.container .remfog{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:80%;
+    margin:auto;
+    font-weight: 300;
+    font-size:smaller;
+    padding-bottom:15px;
+}
+.container .remfog>.remember{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:5px;
+}
+
+.container .remfog a{
+    text-decoration:none;
+    color:rgb(65, 55, 173); 
+    transition-duration:0.01s;  
+}
+.container .remfog a:hover{
+    color:rgb(22, 9, 165);
+    font-weight:450;
+}
+.container .button [type="submit"]{
+    padding:12px 40px;
+    font-size:80%;
+    width:80%;
+    border-color:rgba(92, 84, 180, 0.196);
+    background-color:rgba(92, 84, 180, 0.859);  
+    border-radius:10px;
+    color:white; 
+    margin-bottom:20px; 
+}
+.container .button>i{
+    color:white;
+    position:relative;
+    left:35%;
+    font-size:80%;
+    font-weight:bold;
+}
+.container .not{
+    margin-top:25px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    font-size:smaller;
+    font-weight:300;
+}
+.container .not> .sign{
+    padding-left:10px;
+}
+.container .not a{
+    text-decoration:none;
+    color:rgba(72, 63, 171, 0.947);
+    transition-duration:0.01s;
+}
+.container .not .sign>a:hover{
+    color:rgba(17, 4, 159, 0.947);
+    font-weight:500;
+}

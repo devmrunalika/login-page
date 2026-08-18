@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project login Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="project1.css">
+</head>
+<body>
+    <div class="container">
+        <div class="circleprofile">
+            <label for="profilepic">
+        <i class="fa-solid fa-circle-user"></i>
+        </label> 
+        </div>
+        <h2>Welcome Back</h2>
+        <p class="log">Login to continue</p>
+        <form action="/server">
+        <div class="username">            
+            <i class="fa-regular fa-user"></i>
+            <input type="text" placeholder="Username" id="username" name="user" required>        
+        </div>
+        <div class="password">
+            <i class="fa-solid fa-lock"></i>
+                <input type="password" id="pass" placeholder="Password" name="pass" required>
+    
+        </div>
+        <div class="remfog">
+            <div class="remember">
+            <input type="checkbox" id="check" name="remember">
+            <label for="check">Remember me</label>
+            </div>
+            <a href="#">Forget Password?</a>
+        </div>
+        <div class="button">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            
+                <button type="submit">Login</button>
+            
+        </div>
+        </form>
+        <div class="not">
+            <p>Don't have an account?</p>
+            <div class="sign">
+            <a href="#">Sign Up</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
